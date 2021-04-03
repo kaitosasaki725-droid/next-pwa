@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import Link from 'next/link'
 
 const Index = () => (
   <>
@@ -6,6 +7,7 @@ const Index = () => (
       <title>next-pwa example</title>
     </Head>
     <h1>Next.js + PWA = AWESOME!</h1>
+    <Link href='/about'>About</Link>
   </>
 )
 
